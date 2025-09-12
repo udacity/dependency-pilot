@@ -3,7 +3,7 @@ numpy==1.26.3
 pandas==2.1.4
 seaborn==0.13.1
 openpyxl==3.1.2
-pillow==10.2.0
+pillow==10.3.0
 scikit-learn==1.4.0
 scipy==1.11.4
 sqlalchemy==2.0.25
@@ -17,7 +17,7 @@ seaborn==0.13.2
 sqlalchemy==2.0.25
 statsmodel==0.14.1
 openpyxl==3.1.2
-pillow==10.2.0
+pillow==10.3.0
 twine==5.0.0
 flask==3.0.2
 plotly==5.19.0
