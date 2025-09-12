@@ -18,7 +18,7 @@ sqlalchemy==2.0.25
 statsmodel==0.14.1
 openpyxl==3.1.2
 pillow==10.2.0
-twine==5.0.0
+twine==6.2.0
 flask==3.0.2
 plotly==5.19.0
 pytest==8.0.1
